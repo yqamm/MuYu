@@ -1,0 +1,17 @@
+{
+	"CommonInfo":{
+		"project.ide.version":"26.0.0.865",
+		"current.select.product":"default",
+		"current.select.buildMode":"",
+		"crossplatform.projectType":""
+	},
+	"BuildOptions":{
+		"SELECT_BUILD_PRODUCT":"default",
+		"BUNDLE_NAME":"com.muli.player",
+		"BUILD_PATH":{
+			"OUTPUT_PATH":"D:\\Harmony\\MuLi\\build\\outputs\\default"
+		},
+		"SELECT_BUILD_MODE":""
+	},
+	"CertConfig":{}
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "沐语邮箱主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "沐语 · 鸿蒙原生第三方邮箱"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "沐语"
+    }
+  ]
+}

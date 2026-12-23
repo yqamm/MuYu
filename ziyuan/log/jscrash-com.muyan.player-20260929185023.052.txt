@@ -1,0 +1,118 @@
+Device info:HUAWEI Mate 70 Pro 优享版
+Build info:PLR-AL50 7.0.0.109(SP6C00E105R9P3)
+DeviceDebuggable:No
+Fingerprint:7ab51c01408e4816457096f678def68c2617acf1955c0e68341a218440994ece
+Timestamp:2026-09-29 18:50:23.052
+Module name:com.muyan.player
+ReleaseType:debug
+CpuAbi:arm64-v8a
+Version:1.0.9
+VersionCode:3000009
+IsSystemApp:No
+PreInstalled:No
+Foreground:Yes
+Pid:24691
+Uid:20020328
+Process name:com.muyan.player
+App running unique id:4944519889673496857
+Process life time:120s
+Process Memory(kB): 172163(Rss)
+Device Memory(kB): Total 11893236, Free 720928, Available 3237888
+Page switch history:
+  18:49:33.601 :enters foreground
+Reason:TypeError
+Error name:TypeError
+Error message:Cannot read property length of undefined
+Stacktrace:
+    at anonymous entry (entry/src/main/ets/pages/MoodCalendarPage.ets:530:23)
+    at updateFunc (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10657:1)
+    at observeComponentCreation2 (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10687:1)
+    at recordCard entry (entry/src/main/ets/pages/MoodCalendarPage.ets:515:10)
+    at forEachItemGenFunction entry (entry/src/main/ets/pages/MoodCalendarPage.ets:418:17)
+    at anonymous (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:6408:1)
+    at forEachUpdateFunction (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:6402:1)
+    at anonymous entry (entry/src/main/ets/pages/MoodCalendarPage.ets:417:23)
+    at updateFunc (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10657:1)
+    at observeComponentCreation2 (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10687:1)
+    at anonymous entry (entry/src/main/ets/pages/MoodCalendarPage.ets:421:26)
+    at ifElseBranchUpdateFunction (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:5356:1)
+    at anonymous entry (entry/src/main/ets/pages/MoodCalendarPage.ets:415:46)
+    at updateFunc (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10657:1)
+    at observeComponentCreation2 (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10687:1)
+    at initialRender entry (entry/src/main/ets/pages/MoodCalendarPage.ets:397:14)
+    at initialRenderView (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10112:1)
+HybridStack:
+#00 pc 00000000004397bc /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#01 pc 0000000000437244 /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#02 pc 0000000000436b64 /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#03 pc 0000000000479e88 /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#04 pc 0000000000478524 /system/lib64/platformsdk/libark_jsruntime.so(panda::ecmascript::ObjectFactory::GetJSError(panda::ecmascript::base::ErrorType const&, char const*, panda::ecmascript::StackCheck)+240)(c68af8359369009f6619ec735d6403f1)
+#05 pc 00000000002c7308 /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#06 pc 00000000002c53c0 /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#07 pc 0000000000e85c5c /system/lib64/module/arkcompiler/stub.an(RTStub_CallRuntime+44)
+#08 pc 0000000000ce1320 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleLdobjbynameImm8Id16StwCopy+5656)
+#09 at anonymous entry (entry/src/main/ets/pages/MoodCalendarPage.ets:530:23)
+#10 at updateFunc (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10657:1)
+#11 at observeComponentCreation2 (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10687:1)
+#12 at recordCard entry (entry/src/main/ets/pages/MoodCalendarPage.ets:515:10)
+#13 pc 0000000000213a24 /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#14 pc 000000000045e048 /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#15 pc 0000000000e884fc /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+44)
+#16 pc 0000000000cf4f8c /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallarg1Imm8V8StwCopy+376)
+#17 at forEachItemGenFunction entry (entry/src/main/ets/pages/MoodCalendarPage.ets:418:17)
+#18 at anonymous (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:6408:1)
+#19 pc 0000000000bd46f8 /system/lib64/module/arkcompiler/stub.an(BuiltinStub_ArrayForEachStwCopy+792)
+#20 pc 0000000000cdfb94 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis1Imm8V8V8StwCopy+536)
+#21 at forEachUpdateFunction (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:6402:1)
+#22 at anonymous entry (entry/src/main/ets/pages/MoodCalendarPage.ets:417:23)
+#23 at updateFunc (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10657:1)
+#24 at observeComponentCreation2 (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10687:1)
+#25 at anonymous entry (entry/src/main/ets/pages/MoodCalendarPage.ets:421:26)
+#26 at ifElseBranchUpdateFunction (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:5356:1)
+#27 at anonymous entry (entry/src/main/ets/pages/MoodCalendarPage.ets:415:46)
+#28 at updateFunc (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10657:1)
+#29 at observeComponentCreation2 (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10687:1)
+#30 at initialRender entry (entry/src/main/ets/pages/MoodCalendarPage.ets:397:14)
+#31 at initialRenderView (/usr1/hmos_for_system/src/increment/sourcecode/out/generic_generic_arm_64only/general_all_phone_standard/obj/foundation/arkui/ace_engine/frameworks/bridge/declarative_frontend/stateMgmt.js:10112:1)
+#32 pc 0000000000213a24 /system/lib64/platformsdk/libark_jsruntime.so(c68af8359369009f6619ec735d6403f1)
+#33 pc 0000000000a61174 /system/lib64/platformsdk/libark_jsruntime.so(panda::FunctionRef::Call(panda::ecmascript::EcmaVM const*, panda::Local<panda::JSValueRef>, panda::Local<panda::JSValueRef> const*, int, bool)+1124)(c68af8359369009f6619ec735d6403f1)
+#34 pc 0000000000cdc580 /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#35 pc 0000000000c92d80 /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#36 pc 0000000000c9132c /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#37 pc 0000000000c906ac /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#38 pc 000000000221c9ac /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#39 pc 0000000000c687cc /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#40 pc 0000000000c61368 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::BoxLayoutAlgorithm::Measure(OHOS::Ace::NG::LayoutWrapper*)+6768)(892753bc0d7af42b5cd8d36ff2e699c7)
+#41 pc 0000000000b09574 /system/lib64/platformsdk/libace_compatible.z.so(non-virtual thunk to OHOS::Ace::NG::FrameNode::Measure(std::__h::optional<OHOS::Ace::NG::LayoutConstraintT<float>> const&)+21092)(892753bc0d7af42b5cd8d36ff2e699c7)
+#42 pc 0000000000bd706c /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#43 pc 0000000000bcee00 /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#44 pc 0000000000c6eaec /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::Measure(std::__h::optional<OHOS::Ace::NG::LayoutConstraintT<float>> const&)+20340)(892753bc0d7af42b5cd8d36ff2e699c7)
+#45 pc 0000000000aa36f8 /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::FrameNode::CreateLayoutTask(bool, OHOS::Ace::LayoutType)+1124)(892753bc0d7af42b5cd8d36ff2e699c7)
+#46 pc 0000000000a9e9a8 /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#47 pc 0000000000a889bc /system/lib64/platformsdk/libace_compatible.z.so(OHOS::Ace::NG::PipelineContext::FlushVsync(unsigned long, unsigned long)+10012)(892753bc0d7af42b5cd8d36ff2e699c7)
+#48 pc 000000000166ea08 /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#49 pc 0000000000c4e2ac /system/lib64/platformsdk/libace_compatible.z.so(892753bc0d7af42b5cd8d36ff2e699c7)
+#50 pc 000000000005632c /system/lib64/platformsdk/libwmutil.z.so(abfe0a45e66bbef5027af61ab8943b7e)
+#51 pc 00000000000367ec /system/lib64/libvsync.z.so(4ab21779ac145c633dc22ea6e39eb10c)
+#52 pc 0000000000034210 /system/lib64/libvsync.z.so(OHOS::Rosen::VSyncCallBackListener::OnReadable(int)+460)(4ab21779ac145c633dc22ea6e39eb10c)
+#53 pc 0000000000039860 /system/lib64/chipset-sdk-sp/libeventhandler.z.so(5c64b004820f84eacd0f4cbad3d8b411)
+#54 pc 000000000001a218 /system/lib64/chipset-sdk-sp/libeventhandler.z.so(5c64b004820f84eacd0f4cbad3d8b411)
+#55 pc 0000000000045244 /system/lib64/chipset-sdk-sp/libeventhandler.z.so(OHOS::AppExecFwk::EventRunner::Run()+384)(5c64b004820f84eacd0f4cbad3d8b411)
+#56 pc 00000000000dfe78 /system/lib64/platformsdk/libappkit_native.z.so(OHOS::AppExecFwk::MainThread::Start()+316)(8e591cb4e9dc5f1173a156469a34fc8e)
+#57 pc 000000000000b6e4 /system/lib64/appspawn/appspawn/libappspawn_ace.z.so(465e8cf90713b1b9e5f73265106096a9)
+#58 pc 000000000000d560 /system/bin/appspawn(91b763e5073bd919a27317b67dd2079d)
+#59 pc 000000000001bc00 /system/bin/appspawn(91b763e5073bd919a27317b67dd2079d)
+#60 pc 000000000001a850 /system/bin/appspawn(91b763e5073bd919a27317b67dd2079d)
+#61 pc 00000000000175b0 /system/bin/appspawn(91b763e5073bd919a27317b67dd2079d)
+#62 pc 0000000000017ba8 /system/lib64/chipset-sdk-sp/libbegetutil.z.so(5b2402a63e8adb85f9ad0545e955514a)
+#63 pc 00000000000174c0 /system/lib64/chipset-sdk-sp/libbegetutil.z.so(5b2402a63e8adb85f9ad0545e955514a)
+#64 pc 00000000000146a8 /system/lib64/chipset-sdk-sp/libbegetutil.z.so(5b2402a63e8adb85f9ad0545e955514a)
+#65 pc 0000000000014090 /system/lib64/chipset-sdk-sp/libbegetutil.z.so(5b2402a63e8adb85f9ad0545e955514a)
+#66 pc 0000000000013fb0 /system/bin/appspawn(91b763e5073bd919a27317b67dd2079d)
+#67 pc 0000000000011508 /system/bin/appspawn(91b763e5073bd919a27317b67dd2079d)
+#68 pc 00000000000b621c /system/lib/ld-musl-aarch64.so.1(328898e259673984858815d01ecdb9e3)
+#69 pc 000000000000d250 /system/bin/appspawn(91b763e5073bd919a27317b67dd2079d)
+
+HiLog:
+09-29 18:49:33.563 24691 24691 I A00000/com.muyan.player/MuYan: Ability onCreate
+09-29 18:49:33.676 24691 24691 I A00000/com.muyan.player/MuYan: Succeeded in loading the content.
