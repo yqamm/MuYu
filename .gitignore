@@ -1,0 +1,36 @@
+# 构建产物与缓存
+/.hvigor/
+/build/
+/entry/build/
+/entry/.preview/
+**/.preview/
+**/.cxx/
+/oh_modules/
+**/oh_modules/
+/node_modules/
+**/node_modules/
+*.hap
+*.hsp
+*.app
+*.har
+*.log
+*.tmp
+*.swp
+
+# DevEco Studio / IDE 本地文件
+.idea/
+*.iml
+.DS_Store
+local.properties
+
+# 本地签名材料与密钥（严禁上传）
+*.p12
+*.p7b
+*.cer
+*.csr
+*.keystore
+*.jks
+*.pem
+*.key
+/mulizs/
+/ziyuan/

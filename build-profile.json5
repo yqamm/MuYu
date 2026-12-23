@@ -1,24 +1,9 @@
 {
   "app": {
-    "signingConfigs": [
-      {
-        "name": "default",
-        "type": "HarmonyOS",
-        "material": {
-          "storeFile": "D:/Harmony/MuYu/mulizs/yuts.p12",
-          "storePassword": "000000188B78180C6C06173F581DBB5014859DF74E185B08E3F28AF42A361A01C0B52CF417A02FE3",
-          "keyAlias": "yqts",
-          "keyPassword": "00000018A860532A057A532BC5EAF11A249A116FD725429FE2D3CEFC678E55E1FAAFC66447E0B669",
-          "signAlg": "SHA256withECDSA",
-          "profile": "D:/Harmony/MuYu/mulizs/muyuts.p7b",
-          "certpath": "D:/Harmony/MuYu/mulizs/YQTS.cer"
-        }
-      }
-    ],
+    "signingConfigs": [],
     "products": [
       {
         "name": "default",
-        "signingConfig": "default",
         "targetSdkVersion": "26.0.0",
         "compatibleSdkVersion": "6.1.0(23)",
         "runtimeOS": "HarmonyOS",

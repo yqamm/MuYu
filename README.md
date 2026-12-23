@@ -82,7 +82,7 @@ $env:PATH = 'D:\DevEco Studio\jbr\bin;' + $env:PATH
 & 'D:\DevEco Studio\tools\hvigor\bin\hvigorw.bat' assembleHap --mode module -p product=default -p buildMode=debug --no-daemon
 ```
 
-产物：`entry/build/default/outputs/default/entry-default-signed.hap`。签名配置位于 `build-profile.json5`（`signingConfigs.default`，指向本工程 `mulizs/`）。可通过 `hdc install -r entry-default-signed.hap` 安装。
+产物：`entry/build/default/outputs/default/entry-default-unsigned.hap`（未签名）。仓库不包含本地签名材料；如需签名安装，请在 DevEco Studio 中打开 **File → Project Structure → Signing Configs** 配置自己的证书，或自行在本地 `build-profile.json5` 中添加 `signingConfigs`（相关证书与密码文件已被 `.gitignore` 排除，请勿提交）。也可通过 `hdc install -r <已签名 HAP>` 安装。
 
 ## 说明
 
